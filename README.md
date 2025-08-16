@@ -1,6 +1,6 @@
-# 🌟 Glass Effect Profile Card
+# 🌟 Glass Effect Card
 
-A modern, reusable profile card component with a sleek **glassmorphism effect**.
+A modern, reusable card component with a sleek **glassmorphism effect**.
 Perfect for showcasing user profiles, team members, or personal portfolios.
 
 ---
@@ -25,10 +25,10 @@ Perfect for showcasing user profiles, team members, or personal portfolios.
 
 ```bash
 # Clone this repo
-git clone https://github.com/readyuicomponent/glass-effect-profile-card.git
+git clone https://github.com/readyuicomponent/glass-card.git
 
 # Navigate into the folder
-cd glass-effect-profile-card
+cd glass-card
 
 # Install with your package manager ( like npm, pnpm, yarn, etc. )
 npm i
